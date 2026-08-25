@@ -1,0 +1,428 @@
+/* ===================================
+step 1- css reset + basic setup
+
+teach
+-universal sector
+-margin
+-padding
+-box-sizing
+-font-family
+======================================*/
+
+*{margin: 0;
+  padding: 0;
+  box-sizing: border-box;  
+
+}
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: gold;
+    background-color:rgb(0, 0, 12);
+
+}
+/*==============================
+step 2- container
+learn:
+-width
+-max-width
+-margin:auto
+-reusable classes
+=================================*/
+.container{
+    width: 98%;
+    max-width: 1100px;
+    margin: auto;
+}
+/*===============================
+step 3 -header
+learn::
+-background- color 
+-padding
+-color
+=================================*/ 
+.header{
+    background-color: black;
+    color: gold;
+    padding: 20px 0;
+}
+/*===================================
+step 4-navbar+ flexbox
+learn
+-display:flex
+-justify-content
+-align-items
+-gap
+==================================*/
+.header .container
+{
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+.navbar{
+    display: flex;
+    gap: 30px;
+}
+.navbar a{
+    color:rgb(29, 8, 8);
+    text-decoration: none;
+    font-weight: bold;
+
+}
+/*================================
+step 6-hero section
+
+learn:
+-padding
+-text-allign
+-font-size
+-line-height
+==================================*/
+.hero{
+    background-color: black;
+    color: gold;
+    text-align: center;
+    padding: 100px 20px;
+}
+/*======================================
+step7-button
+learn:
+-padding
+-border
+-border-radius
+-display
+-cursor
+=====================================*/
+.btn{
+    display: inline-block;
+    background-color: gold;
+    color: black;
+    padding: 12px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+/*============================
+step 8-section spacing
+learn
+-margin
+-padding
+================================*/
+.sectionP{
+    padding: 70px 0;
+
+}
+.section-title{
+    text-align: center;
+    font-size: 35px;
+    margin-bottom: 40px;
+
+}
+/*==========================
+step 9-box model
+learn
+-padding
+-border
+-border-radius
+-box-shadow
+============================*/
+
+
+.about-box{
+background-color: black;
+padding: 30px;
+border: 1px solid white #ddd;
+border-radius: 10px;
+box-shadow: 10px;
+box-shadow: 0 5px 15px rgba(0,0,0,0.00);
+
+}
+/*==========================
+step 10 image
+learn
+-width
+-height
+-object-fit
+-border-radius
+============================*/
+.about-box img{
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+/*==========================
+step 11- flexbox for about section
+learn
+-flex
+-align items
+-gap
+============================*/
+.about-box{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+/* ==============================================
+    STEP 12- SKILLS WITH FLEXBOX
+
+    LEARN:
+    - flex-wrap
+    - flex
+    - gap
+==============================================*/
+
+.skills-container{
+  display: flex;
+
+  justify-content: center;
+
+  gap: 20px;
+
+  flex-wrap: wrap;
+}
+
+/* ==============================================
+    STEP 13- CARD DESIGN
+
+    LEARN:
+    - width
+    - padding
+    - border
+    - box-shadow
+    - border-radius
+==============================================*/
+
+.skill-card{
+  background-color: black;
+
+  width: 30%;
+
+  padding: 30px;
+
+  text-align: center;
+
+  border-radius: 10px;
+
+  box-shadow: 0 5px 15px rgba(28, 31, 214, 0.08);
+}
+
+/* ==============================================
+    STEP 14- CSS GRID
+
+    LEARN:
+    - display: grid
+    - grid-template-columns
+    -repeat()
+    -1fr
+==============================================*/
+
+.projects-container{
+  display: grid;
+
+  grid-template-columns: repeat(3, 3fr);
+
+  gap: 25px;
+}
+
+/* ==============================================
+    STEP 15 - PROJECT CARD
+
+    LEARN:
+    - overflow
+    -border-radius
+==============================================*/
+
+.project-card{
+  background-color: black;
+
+  border-radius: 10px;
+
+  overflow: hidden;
+
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08,);
+}
+
+/* ==============================================
+    STEP 16 - PROJECT IMAGE
+
+    LEARN:
+    - width
+    - height
+    -object-fit
+==============================================*/
+
+.project-card img{
+  width: 100%;
+  height: 200px;
+
+  object-fit: cover;
+}
+
+/* ==============================================
+    STEP 17- PROJECT CONTAINER
+
+    LEARN:
+    - padding
+    - line height
+==============================================*/
+
+.project-content{
+  padding: 20px;
+}
+
+.projects-content  p{
+  line-height: 1.6;
+  margin: 10px 0;
+}
+
+/* ==============================================
+    STEP 18- HOVER EFFECT
+
+    LEARN:
+    - hover
+    -color changes
+==============================================*/
+
+.navbar a:hover{
+  color: #60a5fa;
+  font-size: 20px;
+}
+/* ========================
+step 19-transitions
+learn
+-transitions
+-smooth effects
+============================*/
+.navbar a,
+.project-link
+.btn{
+    transition: 0.4s;
+    text-decoration: none;
+}
+
+/* =====================
+step 20 - form
+learn
+-width
+-padding
+-border
+-border-radius
+-outlne
+===============================*/
+.contact-form{
+
+   max-width: 600px;
+   margin: auto;
+   display: flex;
+   flex-direction: column; 
+   gap: 15px;
+
+}
+
+.contact-form input,
+.contact-form textarea{
+    width: 100%;
+    padding: 15px;
+    border: 1px solid color white;
+    border-radius: 50px;
+    font-size: 16px;
+    outline: none;
+}
+/* ===================
+step 21- form focus
+learn
+-focus
+=====================*/
+.contact-form input:focus,
+.contact-formt textarea:focus{
+    border-color: red;
+}
+    
+
+/* ================
+step 22 button 
+learn
+button-styling
+cursor
+hover
+===========================*/
+
+
+.contact-form button{
+
+    background-color: gold;
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.4s;
+}
+/* ======================
+step 23 position
+learn
+position:relative
+position:absolute
+top/right/buttom/left
+
+======================*/
+.project-card{
+
+    position: relative;
+}
+/* =========================
+step 24 footer
+learn
+background
+color
+padding
+text-align
+======================*/
+
+.footer{
+    background-color: black;
+    color: gold;
+    text-align: center;
+    padding: 30px;
+}
+
+/* =====================
+step 25
+learn
+media quaries
+mobile first thinking
+changing layouts on smaller screen
+
+
+==========================*/
+ @media( max-width:768px){
+/* navbar */
+ .header .container{
+    flex-direction :column;
+    gap: 20px;
+ }
+ 
+ 
+ /* about */
+ .about-box{
+    flex-direction: column;
+    text-align: center;
+ }
+}
+/* skills */
+.skill-card{
+    width: 100%;
+
+}
+/* projects */
+.projects-container{
+    grid-template-columns: 1fr;
+
+}
+/* hero */
+.hero h2{
+    font-size: 35px;
+}

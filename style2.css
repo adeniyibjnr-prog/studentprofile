@@ -1,0 +1,35 @@
+table{
+    width: 100%;
+    border-collapse: collapse;
+    font-family: sans-serif;
+}
+th,td{
+    padding: 12px 16px;
+    text-align: left;
+}
+th{
+    background-color: blue;
+    color: white;
+    font-weight: bold;
+}
+tr{
+    border-bottom: 1px solid #e2e8f0;
+}
+tbody tr:nth-child(even){
+    background-color: #f8fafc;
+}
+tbody tr:hover{
+    background-color: #f1f5f9;
+}
+
+th:hover{
+    background-color: darkgray;
+    cursor: pointer;
+    transition: 0.4s;
+    color: black;
+    transition: 0.5s;
+}
+thead tr:hover{
+background-color: darkviolet;
+color: darkorange;
+}
